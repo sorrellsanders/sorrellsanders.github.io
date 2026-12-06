@@ -111,7 +111,6 @@
   .on-dark .video-card .sub{color:var(--muted-dark)}
   .on-light .video-card .sub,.on-soft .video-card .sub{color:var(--muted-light)}
   .video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:var(--radius);overflow:hidden}
-  .video-frame.tall{aspect-ratio:4/3;max-width:760px}
   .video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
   .featured{border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:clamp(18px,3.5vw,32px);background:var(--charcoal)}
   .featured .tag{display:inline-block;background:var(--teal);color:#06231c;font-weight:800;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:6px 12px;margin-bottom:14px}
@@ -265,9 +264,16 @@
     <div class="wrap">
       <div class="section-head">
         <h2>Reels</h2>
-        <p>Film, animation voiceover, and commercial work.</p>
+        <p>Commercial, film, and animation voiceover work.</p>
       </div>
       <div class="video-grid">
+        <article class="video-card" id="commercial">
+          <h3>Intapp — “The Map” (Celeste)</h3>
+          <p class="sub">New commercial — Sorrell plays Celeste in “The Map,” a 26-second spot for Intapp. <a class="text-link" href="https://fast.wistia.net/embed/iframe/sesq9vqfzl" target="_blank" rel="noopener">Open in the full-screen player →</a></p>
+          <div class="video-frame">
+            <iframe src="https://fast.wistia.net/embed/iframe/sesq9vqfzl" title="Intapp — The Map — Sorrell Sanders as Celeste" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
+          </div>
+        </article>
         <article class="video-card">
           <h3>Film Reel</h3>
           <p class="sub">On-camera film work.</p>
@@ -276,37 +282,23 @@
           </div>
         </article>
         <article class="video-card">
-          <h3>Animation — Voiceover</h3>
-          <p class="sub">Animation voiceover reel.</p>
-          <div class="video-frame tall">
-            <iframe src="https://player.vimeo.com/video/91484975?h=00222bd183&color=1BBC9B&title=0&portrait=0" title="Sorrell Sanders — Animation Voiceover Reel" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+          <h3>Commercial Reel</h3>
+          <p class="sub">Commercial work.</p>
+          <div class="video-frame">
+            <iframe src="https://player.vimeo.com/video/91484416?h=252d8d2c8a&color=1BBC9B&portrait=0" title="Sorrell Sanders — Commercial Reel" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
           </div>
         </article>
         <article class="video-card">
-          <h3>Commercial Reel</h3>
-          <p class="sub">Commercial work — see also the featured Intapp spot below.</p>
+          <h3>Animation — Voiceover</h3>
+          <p class="sub">Animation voiceover reel.</p>
           <div class="video-frame">
-            <iframe src="https://player.vimeo.com/video/91484416?h=252d8d2c8a&color=1BBC9B&portrait=0" title="Sorrell Sanders — Commercial Reel" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+            <iframe src="https://player.vimeo.com/video/91484975?h=00222bd183&color=1BBC9B&title=0&portrait=0" title="Sorrell Sanders — Animation Voiceover Reel" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
           </div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- COMMERCIAL — INTAPP -->
-  <section class="on-dark section-pad" id="commercial" style="padding-top:0">
-    <div class="wrap">
-      <div class="featured">
-        <span class="tag">New commercial</span>
-        <h3>Intapp — “The Map” (Celeste)</h3>
-        <p>Sorrell plays Celeste in “The Map” — a 26-second spot for Intapp. Tap play, then the fullscreen button in the player to watch it full-screen on phone or laptop.</p>
-        <div class="video-frame">
-          <iframe src="https://fast.wistia.net/embed/iframe/sesq9vqfzl" title="Intapp — The Map — Sorrell Sanders as Celeste" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
-        </div>
-        <p style="margin-top:16px"><a class="text-link" href="https://fast.wistia.net/embed/iframe/sesq9vqfzl" target="_blank" rel="noopener">Open “The Map” in the full-screen player →</a></p>
-      </div>
-    </div>
-  </section>
 
   <!-- SHORTS -->
   <section class="on-soft section-pad" id="shorts">
